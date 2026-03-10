@@ -29,3 +29,30 @@ document.addEventListener("DOMContentLoaded", () => {
         resultSpan.textContent = `≈ ${cost.toFixed(2)} ₽`;
     });
 });
+
+// Плавный скролл для всех ссылок в навигации
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+});
+
+const scrollTopBtn = document.getElementById('scroll-top');
+
+// Показывать кнопку, если прокрутка > 300px
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+        scrollTopBtn.style.display = 'block';
+    } else {
+        scrollTopBtn.style.display = 'none';
+    }
+});
+
+// При клике — плавно наверх
+scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
