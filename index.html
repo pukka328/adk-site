@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>АДК Транс — Грузоперевозки</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Шапка -->
+<header>
+    <a href="#about-company">
+        <img src="картинки для сайта/логотип конторы.png" alt="Логотип АДК Транс" id="logo">
+    </a>
+    <nav>
+        <a href="#about-company">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+
+    <!-- Кнопка для открытия калькулятора -->
+    <div class="header-right">
+    <button id="calc-toggle">Рассчитать стоимость</button>
+
+    <div id="calc-popup" class="hidden">
+        <input type="number" id="cargo-weight" placeholder="Вес (кг)" min="1">
+        <input type="number" id="distance" placeholder="Расстояние (км)" min="1">
+        <select id="cargo-type">
+            <option value="standard">Стандарт</option>
+            <option value="express">Экспресс</option>
+        </select>
+        <button id="calc-button">Рассчитать</button>
+        <span id="calc-result"></span>
+    </div>
+
+        <!-- Социальные иконки -->
+        <div class="social-icons">
+            <a href="https://wa.me/77775083188" target="_blank">
+                <img src="картинки для сайта/whatsapp.png" alt="WhatsApp">
+            </a>
+            <a href="https://t.me/regginplug" target="_blank">
+                <img src="картинки для сайта/telegram.png" alt="Telegram">
+            </a>
+            <a href="+77775083188" target="_blank">
+                <img src="картинки для сайта/макс месенджер.png" alt="Max">
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<!-- Блок о компании -->
+<section id="about-company">
+    <div class="about-container">
+        <h2><span style="color:#e63946; font-weight:bold;">АДК Транс</span> — надежный партнёр в грузоперевозках</h2>
+        <p>
+            Наша компания уже более 10 лет успешно осуществляет грузоперевозки по всей территории России, 
+            а также по странам ближнего зарубежья и Китаю. Мы предлагаем комплексные логистические решения 
+            для бизнеса и частных клиентов, гарантируя безопасность, скорость и сохранность вашего груза. 
+        </p>
+        <p>
+            Собственный автопарк современной техники, опытная команда водителей и менеджеров, а также 
+            индивидуальный подход к каждому клиенту позволяют нам выполнять заказы любой сложности. 
+            Мы ценим ваше время и доверие, поэтому каждый маршрут планируется максимально эффективно.
+        </p>
+        <a href="#services" class="btn-primary">Наши услуги</a>
+    </div>
+</section>
+
+<!-- Блок услуг -->
+<section id="services">
+    <h2>Наши услуги</h2>
+    <div class="service-cards">
+        <div class="card">
+            <img src="картинки для сайта/перевозки.png" alt="Перевозки по РФ">
+            <h3>Перевозки по РФ</h3>
+            <p>Быстро и безопасно доставим груз в любой регион России.</p>
+            <a href="#advantages" class="btn-primary">Заказать доставку</a>
+        </div>
+        <div class="card">
+            <img src="картинки для сайта/международная логистика.png" alt="Международные перевозки">
+            <h3>Международные перевозки</h3>
+            <p>Грузоперевозки по ближнему рубежу и Китаю с полным сопровождением.</p>
+            <a href="#advantages" class="btn-primary">Заказать доставку</a>
+        </div>
+        <div class="card">
+            <img src="картинки для сайта/перевозки быстро.png" alt="Спецгрузы">
+            <h3>Спецгрузы</h3>
+            <p>Перевозка крупногабаритных и опасных грузов согласно нормам.</p>
+            <a href="#advantages" class="btn-primary">Заказать доставку</a>
+        </div>
+    </div>
+</section>
+
+<!-- Блок Преимущества -->
+<section id="advantages">
+    <h2>Преимущества компании</h2>
+    <div class="advantages-cards">
+        <div class="adv-card">
+            <img src="картинки для сайта/одобрение.png" alt="Опыт">
+            <div>
+                <h3>Опыт 10 лет</h3>
+                <p>Мы перевозим грузы безопасно и вовремя.</p>
+            </div>
+        </div>
+        <div class="adv-card">
+            <img src="картинки для сайта/одобрение.png" alt="Автопарк">
+            <div>
+                <h3>Собственный автопарк</h3>
+                <p>Собственные грузовые машины и спецтехника.</p>
+            </div>
+        </div>
+        <div class="adv-card">
+            <img src="картинки для сайта/одобрение.png" alt="Страхование">
+            <div>
+                <h3>Страхование грузов</h3>
+                <p>Ваш груз застрахован на время перевозки.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Блок Показатели компании -->
+<section id="metrics">
+    <h2>Мы можем это подтвердить нашими показателями</h2>
+    <p class="metrics-subtitle">Ежедневно нам доверяют как перевозчики, так и грузоотправители</p>
+
+    <div class="metrics-cards">
+        <div class="metric-card">
+            <img src="картинки для сайта/рост компании.png" alt="Рост">
+            <h3>h2 рост</h3>
+            <p>Ежегодный рост компании</p>
+        </div>
+        <div class="metric-card">
+            <img src="картинки для сайта/отправляем.png" alt="Машины">
+            <h3>Отправляем от 2000 машин в месяц</h3>
+            <p>В среднем в день с нами уезжает 66 машин</p>
+        </div>
+        <div class="metric-card">
+            <img src="картинки для сайта/почему нам доверяют.png" alt="Клиенты">
+            <h3>Более 4000 клиентов</h3>
+            <p>Клиенты доверяют нам постоянно свои грузы</p>
+        </div>
+        <div class="metric-card">
+            <img src="картинки для сайта/вип клиенты.png" alt="VIP">
+            <h3>540 VIP клиентов</h3>
+            <p>540 компаний с оборотом от 1 млрд. являются нашими постоянными клиентами</p>
+        </div>
+        <div class="metric-card">
+            <img src="картинки для сайта/топ сотрудники.png" alt="Команда">
+            <h3>Сегодня на линии с вами работает более 120 профессионалов</h3>
+            <p>У нас работают топ-логисты отрасли</p>
+        </div>
+    </div>
+</section>
+
+<!-- Блок Контакты -->
+<section id="contact">
+    <h2>Контакты</h2>
+    <div class="contact-container">
+        <div class="contact-item">
+            <h3>Телефон:</h3>
+            <p><a href="tel:+79823204381">8 (982) 320-43-81</a></p>
+            <p><a href="tel:+83512183555">8 (351) 218-35-55</a></p>
+        </div>
+        <div class="contact-item">
+            <h3>Email:</h3>
+            <p><a href="mailto:adk@adktrans.ru">adk@adktrans.ru</a></p>
+        </div>
+        <div class="contact-item">
+            <h3>Адрес:</h3>
+            <p>г. Челябинск, ул. Ленина, дом 52а</p>
+        </div>
+    </div>
+
+    <!-- Карта с меткой на нужном адресе -->
+    <div class="contact-map">
+        <iframe 
+            src="https://yandex.ru/map-widget/v1/?um=constructor%3A3d1b9c2f8d9a1b7e8f4c2d6f7a5e1c9d&source=constructor" 
+            width="100%" 
+            height="400" 
+            frameborder="0" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+</main>
+
+<!-- Футер -->
+<footer id="contact">
+    <p>© 2026 АДК Транс</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
